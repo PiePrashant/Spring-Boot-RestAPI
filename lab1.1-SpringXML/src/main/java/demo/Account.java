@@ -6,6 +6,7 @@ public class Account {
 
 	float amt=1000;
     String type;
+	float num;
 	
 	public String getType() {
 		return type;
